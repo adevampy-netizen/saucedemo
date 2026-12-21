@@ -1,0 +1,25 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Allure & other third-party test reports
+/allure-results/
+/allure-report/
+
+# Custom local screenshots / videos (adjust folder names if used)
+/screenshot/
+/videos/
+
+# Environment variables & secrets
+.env
+.env.*
+
+
+
+
+
